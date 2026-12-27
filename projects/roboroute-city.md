@@ -1,10 +1,10 @@
 # RoboRoute City — My Future City Concept
 
-I submitted **RoboRoute City** to the **ORISE October 2026 STEM Cities competition**. My submission was confirmed on **October 30, 2026**. I am waiting for a result.
+I submitted **RoboRoute City** to the **ORISE October 2026 STEM Cities competition**. My submission was confirmed on **October 30, 2026**.
 
 ## My idea
 
-I designed a delivery robot concept for a future city. I thought about how robots could help with deliveries, returns, checking access to paths, and litter collection. I also considered energy, time, and cost.
+My concept is a delivery robot for a future city. How should it choose a route if the quickest one uses more energy or costs more? I thought about how robots could help with deliveries, returns, checking access to paths, and litter collection. I also considered energy, time, and cost.
 
 My presentation includes ideas called AccessScout, RoboDock, ReturnRide, and RoboRoute. Together, they explore how robot tasks and planned routes could fit into everyday city life.
 
