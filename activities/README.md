@@ -4,13 +4,11 @@
 
 I enjoy math and coding problems that take more than one attempt. I participated in AMC 8 in Grade 7 and the NC State Math Contest, and I have explored USACO Bronze problems.
 
-I took the **PSAT/NMSQT on October 28, 2026** and earned a total score of **1140**, including **600 in Math** and **540 in Reading and Writing**. I met or exceeded the College Board college and career readiness benchmarks in both sections. AMC 10 was scheduled for **November 5, 2026**; I will add my participation record and result once confirmed.
-
 ## FBLA
 
 In Grade 7, I won my regional middle-school Business Ethics event and attended the **2026 North Carolina FBLA State Leadership Conference**. Thinking through an ethics question is different from solving a coding problem, but both make me explain why I chose an answer.
 
-In Grade 8, I serve as a **Program of Work Committee Co-Chair** for Carnage FBLA. I am preparing for **Exploring Management and Entrepreneurship** with a partner. My goal is to advance from regionals to the state competition and then nationals. We are still preparing; those are goals, not results.
+In Grade 8, I serve as a **Program of Work Committee Co-Chair** for my school’s FBLA chapter. I am preparing for **Exploring Management and Entrepreneurship** with a partner. My goal is to advance from regionals to the state competition and then nationals. We are still preparing; those are goals, not results.
 
 ## Debate Club
 
@@ -22,11 +20,11 @@ I submitted [**RoboRoute City**](../projects/roboroute-city.md) to the **ORISE S
 
 ## Volunteering
 
-I was selected for **Marbles Kids Museum's Teen Play Corps** and have volunteered there for **24 hours and 33 minutes**. My service has included training, Family Field Day, and Museum Play Host shifts.
+I was selected for **Marbles Kids Museum's Teen Play Corps** and have volunteered there for over 30 hours. My service has included training, Family Field Day, and Museum Play Host shifts.
 
 I also volunteered at the **BugFest Hoppers station**, organized by the **North Carolina Museum of Natural Sciences**, on **September 19, 2026**, with **2 recorded hours**. I helped visitors match insects to habitats and explained the ring-toss game. I practiced giving clear directions and being patient while visitors tried the activities.
 
-Together, my recorded Marbles and BugFest service totals **26 hours and 33 minutes**.
+Between Marbles and BugFest, I’ve volunteered for **nearly 33 hours** through December 2026.
 
 ## Robotics credentials
 

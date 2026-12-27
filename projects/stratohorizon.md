@@ -1,6 +1,6 @@
 # StratoHorizon — A Question About the Horizon
 
-**Status: Proposal submitted for the 2026–27 NASA TechRise Student Challenge.** Our team has not been selected and has not flown this experiment.
+**Status: Proposal submitted for the 2026–27 NASA TechRise Student Challenge.** We’re waiting for the selection results. We haven’t flown the experiment.
 
 ## High-level project timeline
 
@@ -18,11 +18,9 @@ Our teacher is our school team lead. Future Engineers confirmed receipt of our S
 
 The build, showcase, shipping, and flight milestones would apply to our team only if we are selected.
 
-## My starting role
+## My part of the proposal
 
-I am working with three classmates, with **our teacher as our team lead**. My starting focus is **pictures and how they can show tilt**. I bring experience with Python and a camera-based robotics project. My teammates are focusing on saving pictures and sensor readings together, securing and checking the parts, and drawing and explaining our design.
-
-We divided the work and reviewed our proposal with our teacher's guidance. My role focused on planning how to use pictures and account for clouds or glare. We are awaiting the selection results; our next scheduled milestone is January 19, 2027.
+I worked with three classmates and our teacher. I planned how we could use camera pictures to measure tilt, especially when clouds or glare make the horizon hard to see. My teammates worked on matching pictures with sensor readings, securing the parts and explaining the design.
 
 ## Our question
 
@@ -30,9 +28,9 @@ Could a camera looking at Earth's horizon estimate a balloon payload's sideways 
 
 The part that interests me is what happens when the picture is not clear. Clouds, glare, or blur might make the program choose the wrong line. I want to learn how to recognize when a result should not be trusted.
 
-## What we plan to test
+## What we would test
 
-We plan to mount the camera and IMU together, save pictures and sensor readings with timestamps, and compare them afterward. Ground tests at known angles would help us check alignment. We would also keep track of missing images and pictures with no visible horizon.
+If selected, we would mount the camera and IMU together, save pictures and sensor readings with timestamps, and compare them afterward. Ground tests at known angles would help us check alignment. We would also keep track of missing images and pictures with no visible horizon.
 
 If the camera and IMU agree, that is useful, but it does not automatically prove that both are correct.
 

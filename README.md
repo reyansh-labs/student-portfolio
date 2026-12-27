@@ -21,14 +21,14 @@ When I attended Zebra Robotics, I worked on a self-driving vehicle project and l
 | Experience | Where I am now | Read more |
 | --- | --- | --- |
 | NC State MSEN Summer Scholars | Completed July 6–10, 2026 | [My week at camp](learning/summer-scholars.md) |
-| SecureIT cybersecurity workshops | Completed two workshops on September 12 and October 10; the year is still in progress | [Cybersecurity](learning/secureit.md) |
+| SecureIT cybersecurity workshops | Attended 4 of 8 workshops, most recently Systems & Linux and Capture the Flag | [Cybersecurity](learning/secureit.md) |
 | NASA TechRise — StratoHorizon | Submitted our team proposal; awaiting selection results | [Our experiment idea](projects/stratohorizon.md) |
 | ORISE STEM Cities competition | Submitted RoboRoute City | [My city concept](projects/roboroute-city.md) |
 | MSEN Pre-College Saturday Academy | Participating in NC Math 2 and Introduction to Drone Technology | [My learning goals](learning/msen-pre-college.md) |
 
 ## My academic foundation
 
-I am identified as Academically Gifted in Mathematics and am following an accelerated plan with NC Math 2 in one semester and NC Math 3 in the other during Grade 8. I completed NC Math 1 in Grade 7 with a final grade of 96 and earned Level 5 on both my NC Math 1 EOC and Grade 7 Reading EOG. [My math progression](learning/academic-foundation.md) shows my completed courses and current placement.
+I finished NC Math 1 in seventh grade. In eighth grade, I’m taking **NC Math 2 and NC Math 3 in separate semesters**. [My math progression](learning/academic-foundation.md) shows how that connects to my projects.
 
 ## Beyond my projects
 
@@ -40,4 +40,4 @@ I want to write code I can explain, keep better test records, and connect math t
 
 [What's included in this portfolio](PORTFOLIO-NOTES.md) · [Credits](CREDITS.md)
 
-*Last updated: November 25, 2026. This is my personal student portfolio.*
+*Last updated: December 27, 2026. This is my personal student portfolio.*
